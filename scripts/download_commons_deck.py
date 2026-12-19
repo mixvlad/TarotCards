@@ -32,6 +32,46 @@ UA = "TarotCards-dataset/1.0 (https://github.com/mixvlad/TarotCards; m@koz.tv)"
 ACCEPTED_LICENCES = ("public domain", "cc0", "cc by", "cc by-sa")
 
 
+def _rider_waite_map():
+    """Rider-Waite-Smith (1909/1910 Pam-A), cleaned 2100x3600 PNGs (Geldard set).
+
+    Note: on Commons, Ace of Swords and Ace of Pentacles are titled "One of ..."
+    while Cups and Wands use "Ace of ...". The 1909 "Roses & Lilies" back is
+    downloaded alongside the 78 cards as Cover.jpg.
+    """
+    majors = [
+        ("The Fool", "00_Fool"), ("The Magician", "01_Magician"),
+        ("The High Priestess", "02_High_Priestess"), ("The Empress", "03_Empress"),
+        ("The Emperor", "04_Emperor"), ("The Hierophant", "05_Hierophant"),
+        ("The Lovers", "06_Lovers"), ("The Chariot", "07_Chariot"),
+        ("Strength", "08_Strength"), ("The Hermit", "09_Hermit"),
+        ("Wheel of Fortune", "10_Wheel_of_Fortune"), ("Justice", "11_Justice"),
+        ("The Hanged Man", "12_Hanged_Man"), ("Death", "13_Death"),
+        ("Temperance", "14_Temperance"), ("The Devil", "15_Devil"),
+        ("The Tower", "16_Tower"), ("The Star", "17_Star"),
+        ("The Moon", "18_Moon"), ("The Sun", "19_Sun"),
+        ("Judgement", "20_Judgement"), ("The World", "21_World"),
+    ]
+    m = {f"{title} (Rider-Waite Smith tarot deck).png": f"{local}.png" for title, local in majors}
+    suits = {
+        "Cups": ("Cups", "Ace"),
+        "Wands": ("Wands", "Ace"),
+        "Swords": ("Swords", "One"),
+        "Pentacles": ("Pents", "One"),
+    }
+    ranks = [
+        (2, "Two"), (3, "Three"), (4, "Four"), (5, "Five"),
+        (6, "Six"), (7, "Seven"), (8, "Eight"), (9, "Nine"), (10, "Ten"),
+        (11, "Page"), (12, "Knight"), (13, "Queen"), (14, "King"),
+    ]
+    for suit_name, (prefix, ace_word) in suits.items():
+        m[f"{ace_word} of {suit_name} (Rider-Waite Smith tarot deck).png"] = f"{prefix}01.png"
+        for num, word in ranks:
+            m[f"{word} of {suit_name} (Rider-Waite Smith tarot deck).png"] = f"{prefix}{num:02d}.png"
+    m["Waite–Smith Tarot Roses and Lilies cropped.jpg"] = "Cover.jpg"
+    return m
+
+
 def _marseille_map():
     """File-title -> local-name map for the Tarot de Marseille (Single Cards)."""
     suits = {"B": "Wands", "C": "Cups", "S": "Swords", "P": "Pents"}  # Batons / Coins
@@ -197,6 +237,14 @@ def _vieville_map():
 
 
 DECKS = {
+    "rider-waite": {
+        "name": "Rider-Waite-Smith",
+        "category": "Rider-Waite-Smith tarot deck (Geldard)",
+        "subdir": "full-2100",
+        "files": _rider_waite_map(),
+        "note": "Classic 1909/1910 Rider-Waite-Smith deck (Pam-A), cleaned 2100x3600 PNGs "
+                "(Geldard set, PD-old-70) plus the 1909 Roses & Lilies card back.",
+    },
     "sola-busca": {
         "name": "Sola Busca",
         "category": "Sola-Busca tarot deck",
@@ -289,9 +337,10 @@ def fetch_imageinfo(titles):
     return out
 
 
-def download_deck(deck_key, force=False):
+def download_deck(deck_key, force=False, out_dir=None):
     deck = DECKS[deck_key]
-    out_dir = os.path.join("tarot", deck_key, "full")
+    if out_dir is None:
+        out_dir = os.path.join("tarot", deck_key, deck.get("subdir", "full"))
     os.makedirs(out_dir, exist_ok=True)
 
     file_map = deck["files"]
@@ -356,6 +405,7 @@ def download_deck(deck_key, force=False):
 def main():
     ap = argparse.ArgumentParser(description="Download a PD tarot deck from Wikimedia Commons")
     ap.add_argument("--deck", choices=list(DECKS), help="Deck to download")
+    ap.add_argument("--output", help="Override destination directory for downloaded originals")
     ap.add_argument("--force", action="store_true", help="Re-download existing files")
     ap.add_argument("--list", action="store_true", help="List available decks and exit")
     args = ap.parse_args()
@@ -366,7 +416,7 @@ def main():
             cards = sum(not name.startswith("Cover") for name in d["files"].values())
             print(f"  {k:15s} {d['name']} ({cards} cards) - {d['note']}")
         return
-    download_deck(args.deck, force=args.force)
+    download_deck(args.deck, force=args.force, out_dir=args.output)
 
 
 if __name__ == "__main__":

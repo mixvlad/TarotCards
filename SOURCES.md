@@ -7,25 +7,23 @@ This document provides detailed information about the sources of tarot card imag
 ### Source Information
 - **Original Artist**: Pamela Colman Smith (1878-1951)
 - **Original Publisher**: Rider & Company (1909)
-- **Current Source**: Steve-P.org Tarot Collection
-- **Scans**: Third-party scans of an original 1909 "Pam-A" deck, cleaned up and restored by Steve P. ([steve-p.org](https://steve-p.org/cards/RWSa.html))
-- **License**: Public Domain (copyright expired)
+- **Current Source**: Wikimedia Commons — [Category:Rider-Waite-Smith tarot deck (Geldard)](https://commons.wikimedia.org/wiki/Category:Rider-Waite-Smith_tarot_deck_(Geldard))
+- **Card Back**: Wikimedia Commons — [File:Waite–Smith Tarot Roses and Lilies cropped.jpg](https://commons.wikimedia.org/wiki/File:Waite%E2%80%93Smith_Tarot_Roses_and_Lilies_cropped.jpg) (1909 first-edition "Roses & Lilies" back, scanned by Saskia Jansen; stored as both `Cover` and `Cover_Rare` to preserve existing paths)
+- **License**: Public Domain (`PD-old-70`, every file verified as public domain via the Wikimedia Commons API)
+- **Download Method**: `scripts/download_commons_deck.py --deck rider-waite` (fetches the original `2100×3600` lossless PNGs directly from Wikimedia Commons)
 
 ### Image Details
-- **Source URL**: https://steve-p.org/cards/RWSa.html
-- **Download Method**: One-time download; the images are stored in this repository
-- **Image Format**: Lossless PNG originals in `full-png/`; JPG copies (quality 95) in `full/` and `720px/`
-- **Resolution**: High quality scans from original deck
+- **Source URL**: https://commons.wikimedia.org/wiki/Category:Rider-Waite-Smith_tarot_deck_(Geldard)
+- **Original Resolution**: `2100×3600` lossless PNGs on Wikimedia Commons (per-card direct links are recorded in `tarot/rider-waite/metadata.json`)
+- **Stored Formats**: `1086×1862` JPG (quality 95) in `full/`, `1086×1862` lossless PNG in `full-png/`, and `720×1234` JPG (quality 95) in `720px/` — Lanczos-downscaled from the `2100×3600` Commons PNGs while keeping all legacy filenames and directories intact
 
 ### Copyright Status
-The Rider-Waite-Smith tarot deck was published in 1909 and is now in the public domain in most countries. The original artwork by Pamela Colman Smith and the deck design by Arthur Edward Waite are no longer under copyright protection.
+The Rider-Waite-Smith tarot deck was first published in 1909 by Rider & Company; Pamela Colman Smith died in 1951 and Arthur Edward Waite in 1942. Both the original artwork and these Wikimedia Commons scans (`PD-old-70`) are in the public domain worldwide.
+
+> **Note for forks before 2026-12-19:** Earlier commits of this repository included restored Rider-Waite scans by Steve Phillips ([steve-p.org/cards/RWSa.html](https://steve-p.org/cards/RWSa.html)), which are **not** in the public domain and were mistakenly labeled as such. On 2026-12-19 those files were removed and replaced with the public-domain Wikimedia Commons scans above. If you forked this repository before that date, please sync your fork before reusing `tarot/rider-waite/`. Thanks to Steve for pointing this out — if you would like to see his restoration or request permission to use it, please visit his webpage directly.
 
 ### Attribution Requirements
-While the images are in the public domain, it's good practice to acknowledge:
-- **Artist**: Pamela Colman Smith
-- **Publisher**: Rider & Company
-- **Year**: 1909
-- **Scan restoration**: Steve P. (steve-p.org)
+Public domain — attribution is not required, though crediting Pamela Colman Smith, Rider & Company (1909), and Wikimedia Commons is appreciated.
 
 ## Soimoi Tarot Deck
 

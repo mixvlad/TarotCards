@@ -20,9 +20,11 @@
     "Pentacles"
   ],
   "source": {
-    "url": "https://steve-p.org/cards/RWSa.html",
-    "license": "Public Domain",
-    "download_method": "One-time download from Steve-P.org (third-party scans of a 1909 Pam-A deck, restored by Steve P.)"
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Rider-Waite-Smith_tarot_deck_(Geldard)",
+    "cover_url": "https://commons.wikimedia.org/wiki/File:Waite%E2%80%93Smith_Tarot_Roses_and_Lilies_cropped.jpg",
+    "license": "Public Domain (PD-old-70)",
+    "download_method": "scripts/download_commons_deck.py --deck rider-waite (Wikimedia Commons API)"
   },
   "attribution": {
     "artist": "Pamela Colman Smith (1878-1951)",
@@ -32,8 +34,730 @@
   },
   "description": "The Rider-Waite-Smith tarot deck is one of the most influential and widely used tarot decks in the world. Created by artist Pamela Colman Smith under the direction of Arthur Edward Waite, it was first published in 1909. This deck is notable for being the first to illustrate all 78 cards with detailed imagery, including the minor arcana cards which were previously unillustrated in most decks.",
   "historical_significance": "This deck revolutionized tarot by being the first to feature fully illustrated minor arcana cards, making tarot more accessible to the general public. It has become the standard reference deck for tarot interpretation and has influenced countless subsequent decks.",
-  "copyright_status": "Public Domain - The original deck was published in 1909 and is now in the public domain in most countries.",
-  "image_format": "JPG in full/ and 720px/; lossless PNG originals in full-png/",
-  "image_quality": "Full-resolution scans (1086x1810) and 720px versions",
-  "last_updated": "2026-09-23"
+  "copyright_status": "Public Domain (PD-old-70) - The original 1909 deck by Pamela Colman Smith (d. 1951) and Arthur Edward Waite (d. 1942) is in the public domain worldwide. These cleaned scans are sourced from Wikimedia Commons (Geldard set, 2100x3600 PNG originals; 1909 Roses & Lilies card back by Saskia Jansen).",
+  "image_format": "JPG in full/ (1086x1862) and 720px/ (720x1234); lossless PNG in full-png/ (1086x1862). Original 2100x3600 lossless PNGs are linked per card below and downloadable via scripts/download_commons_deck.py --deck rider-waite.",
+  "image_quality": "1086x1862 (full/ and full-png/) and 720x1234 (720px/), downscaled via Lanczos from 2100x3600 Wikimedia Commons PNGs",
+  "last_updated": "2026-12-19",
+  "cards": [
+    {
+      "card": "00_Fool.jpg",
+      "source_file": "The Fool (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Fool_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/The_Fool_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "01_Magician.jpg",
+      "source_file": "The Magician (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Magician_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/The_Magician_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "02_High_Priestess.jpg",
+      "source_file": "The High Priestess (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_High_Priestess_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/The_High_Priestess_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "03_Empress.jpg",
+      "source_file": "The Empress (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Empress_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_Empress_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "04_Emperor.jpg",
+      "source_file": "The Emperor (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Emperor_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Emperor_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "05_Hierophant.jpg",
+      "source_file": "The Hierophant (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Hierophant_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/The_Hierophant_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "06_Lovers.jpg",
+      "source_file": "The Lovers (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Lovers_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/The_Lovers_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "07_Chariot.jpg",
+      "source_file": "The Chariot (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Chariot_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/The_Chariot_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "08_Strength.jpg",
+      "source_file": "Strength (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AStrength_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Strength_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "09_Hermit.jpg",
+      "source_file": "The Hermit (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Hermit_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/The_Hermit_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "10_Wheel_of_Fortune.jpg",
+      "source_file": "Wheel of Fortune (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWheel_of_Fortune_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Wheel_of_Fortune_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "11_Justice.jpg",
+      "source_file": "Justice (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AJustice_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Justice_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "12_Hanged_Man.jpg",
+      "source_file": "The Hanged Man (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Hanged_Man_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/The_Hanged_Man_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "13_Death.jpg",
+      "source_file": "Death (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ADeath_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Death_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "14_Temperance.jpg",
+      "source_file": "Temperance (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATemperance_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Temperance_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "15_Devil.jpg",
+      "source_file": "The Devil (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Devil_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/The_Devil_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "16_Tower.jpg",
+      "source_file": "The Tower (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Tower_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/The_Tower_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "17_Star.jpg",
+      "source_file": "The Star (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Star_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Star_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "18_Moon.jpg",
+      "source_file": "The Moon (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Moon_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/The_Moon_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "19_Sun.jpg",
+      "source_file": "The Sun (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Sun_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/The_Sun_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "20_Judgement.jpg",
+      "source_file": "Judgement (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AJudgement_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Judgement_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "21_World.jpg",
+      "source_file": "The World (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_World_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/The_World_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups01.jpg",
+      "source_file": "Ace of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAce_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ace_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups02.jpg",
+      "source_file": "Two of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATwo_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Two_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups03.jpg",
+      "source_file": "Three of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThree_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Three_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups04.jpg",
+      "source_file": "Four of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFour_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Four_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups05.jpg",
+      "source_file": "Five of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFive_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Five_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups06.jpg",
+      "source_file": "Six of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASix_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Six_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups07.jpg",
+      "source_file": "Seven of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASeven_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Seven_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups08.jpg",
+      "source_file": "Eight of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AEight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Eight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups09.jpg",
+      "source_file": "Nine of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ANine_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Nine_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups10.jpg",
+      "source_file": "Ten of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATen_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ten_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups11.jpg",
+      "source_file": "Page of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3APage_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Page_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups12.jpg",
+      "source_file": "Knight of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AKnight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Knight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups13.jpg",
+      "source_file": "Queen of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AQueen_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Queen_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cups14.jpg",
+      "source_file": "King of Cups (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AKing_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/King_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents01.jpg",
+      "source_file": "One of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AOne_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/One_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents02.jpg",
+      "source_file": "Two of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATwo_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Two_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents03.jpg",
+      "source_file": "Three of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThree_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Three_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents04.jpg",
+      "source_file": "Four of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFour_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Four_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents05.jpg",
+      "source_file": "Five of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFive_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Five_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents06.jpg",
+      "source_file": "Six of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASix_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Six_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents07.jpg",
+      "source_file": "Seven of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASeven_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Seven_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents08.jpg",
+      "source_file": "Eight of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AEight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Eight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents09.jpg",
+      "source_file": "Nine of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ANine_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Nine_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents10.jpg",
+      "source_file": "Ten of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATen_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Ten_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents11.jpg",
+      "source_file": "Page of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3APage_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Page_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents12.jpg",
+      "source_file": "Knight of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AKnight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Knight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents13.jpg",
+      "source_file": "Queen of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AQueen_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Queen_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Pents14.jpg",
+      "source_file": "King of Pentacles (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AKing_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/King_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords01.jpg",
+      "source_file": "One of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AOne_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/One_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords02.jpg",
+      "source_file": "Two of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATwo_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Two_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords03.jpg",
+      "source_file": "Three of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThree_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Three_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords04.jpg",
+      "source_file": "Four of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFour_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Four_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords05.jpg",
+      "source_file": "Five of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFive_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Five_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords06.jpg",
+      "source_file": "Six of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASix_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Six_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords07.jpg",
+      "source_file": "Seven of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASeven_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Seven_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords08.jpg",
+      "source_file": "Eight of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AEight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Eight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords09.jpg",
+      "source_file": "Nine of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ANine_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Nine_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords10.jpg",
+      "source_file": "Ten of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATen_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Ten_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords11.jpg",
+      "source_file": "Page of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3APage_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Page_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords12.jpg",
+      "source_file": "Knight of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AKnight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Knight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords13.jpg",
+      "source_file": "Queen of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AQueen_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Queen_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Swords14.jpg",
+      "source_file": "King of Swords (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AKing_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/King_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands01.jpg",
+      "source_file": "Ace of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAce_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ace_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands02.jpg",
+      "source_file": "Two of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATwo_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Two_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands03.jpg",
+      "source_file": "Three of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThree_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Three_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands04.jpg",
+      "source_file": "Four of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFour_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Four_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands05.jpg",
+      "source_file": "Five of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFive_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Five_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands06.jpg",
+      "source_file": "Six of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASix_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Six_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands07.jpg",
+      "source_file": "Seven of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASeven_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Seven_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands08.jpg",
+      "source_file": "Eight of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AEight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Eight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands09.jpg",
+      "source_file": "Nine of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ANine_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nine_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands10.jpg",
+      "source_file": "Ten of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATen_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ten_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands11.jpg",
+      "source_file": "Page of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3APage_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Page_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands12.jpg",
+      "source_file": "Knight of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AKnight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Knight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands13.jpg",
+      "source_file": "Queen of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AQueen_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Queen_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Wands14.jpg",
+      "source_file": "King of Wands (Rider-Waite Smith tarot deck).png",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AKing_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/King_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+      "original_width": 2100,
+      "original_height": 3600
+    },
+    {
+      "card": "Cover.jpg",
+      "source_file": "Waite–Smith Tarot Roses and Lilies cropped.jpg",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWaite%E2%80%93Smith_Tarot_Roses_and_Lilies_cropped.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Waite%E2%80%93Smith_Tarot_Roses_and_Lilies_cropped.jpg",
+      "original_width": 825,
+      "original_height": 1425
+    },
+    {
+      "card": "Cover_Rare.jpg",
+      "source_file": "Waite–Smith Tarot Roses and Lilies cropped.jpg",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWaite%E2%80%93Smith_Tarot_Roses_and_Lilies_cropped.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Waite%E2%80%93Smith_Tarot_Roses_and_Lilies_cropped.jpg",
+      "original_width": 825,
+      "original_height": 1425
+    }
+  ]
 }

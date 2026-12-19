@@ -40,7 +40,7 @@ python scripts/convert_to_jpg.py
 ## Architecture and Key Components
 
 ### Image Processing Pipeline
-1. **Download Stage**: `download_commons_deck.py` fetches public-domain decks from Wikimedia Commons (Rider-Waite images are already in the repo; their original download script was removed)
+1. **Download Stage**: `download_commons_deck.py` fetches public-domain decks from Wikimedia Commons (including Rider-Waite `2100×3600` PNG originals via `--deck rider-waite`)
 2. **Processing Stage**: `resize_cards.py` creates optimized versions at different resolutions
 3. **Conversion Stage**: `convert_to_jpg.py` standardizes formats
 4. **Animation Stage**: `create_tarot_gif.py` generates various GIF layouts
@@ -48,7 +48,7 @@ python scripts/convert_to_jpg.py
 ### Directory Structure Conventions
 - Original images: `tarot/{deck_name}/full/`
 - Resized versions: `tarot/{deck_name}/720px/`
-- Rider-Waite only: lossless PNG originals in `tarot/rider-waite/full-png/` (`full/` holds JPG copies)
+- Rider-Waite only: `1086×1862` lossless PNG copies in `tarot/rider-waite/full-png/` (`full/` holds `1086×1862` JPG copies; `2100×3600` PNG originals are linked in `metadata.json` and downloadable via `download_commons_deck.py --deck rider-waite`)
 - Generated GIFs: `tarot/{deck_name}/gif/`
 - All scripts must be in `scripts/` directory
 
@@ -79,7 +79,7 @@ Cards follow specific naming patterns:
 ## Working with Tarot Decks
 
 ### Available Decks
-- **rider-waite**: Complete 78-card deck (steve-p.org, public domain)
+- **rider-waite**: Complete 78-card deck (Wikimedia Commons — Geldard `2100×3600` PD-old-70 scans + 1909 Roses & Lilies back, public domain)
 - **soimoi**: Original deck by Mike Koz, generated with an image model, JPG, licensed CC BY 4.0 (`tarot/soimoi/LICENSE`)
 - **sola-busca**: 78 cards `00.jpg`–`77.jpg` (Wikimedia Commons, public domain)
 - **marseille**: 78 PNG cards, historical trump numbering (Wikimedia Commons, public domain)

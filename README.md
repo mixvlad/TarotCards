@@ -10,11 +10,12 @@ This repository contains various tarot card decks: public domain decks and the o
 
 ### Rider-Waite Tarot Deck
 - **Location**: `tarot/rider-waite/`
-- **Source**: [Steve-P.org Tarot Collection](https://steve-p.org/cards/RWSa.html)
-- **License**: Public Domain
+- **Source**: Wikimedia Commons — [Category:Rider-Waite-Smith tarot deck (Geldard)](https://commons.wikimedia.org/wiki/Category:Rider-Waite-Smith_tarot_deck_(Geldard)) (cleaned 1909/1910 Pam-A scans; 1909 Roses & Lilies card back from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Waite%E2%80%93Smith_Tarot_Roses_and_Lilies_cropped.jpg))
+- **License**: Public Domain (`PD-old-70`, verified per file via the Wikimedia Commons API)
 - **Description**: The classic Rider-Waite-Smith tarot deck, one of the most influential and widely used tarot decks in the world.
-- **Formats**: Full resolution (JPG in `full/`, lossless PNG in `full-png/`) and 720px
-- **Complete deck**: 78 cards (22 Major Arcana + 56 Minor Arcana)
+- **Formats**: `1086×1862` (JPG in `full/`, lossless PNG in `full-png/`) and `720×1234` (`720px/`); original `2100×3600` lossless PNGs are linked per card in `tarot/rider-waite/metadata.json` and downloadable via `python scripts/download_commons_deck.py --deck rider-waite`
+- **Complete deck**: 78 cards (22 Major Arcana + 56 Minor Arcana) + card back
+- **Note for forks before 2026-12-19**: Earlier commits contained restored scans by Steve Phillips ([steve-p.org/cards/RWSa.html](https://steve-p.org/cards/RWSa.html)), which are **not** in the public domain. Please run **Sync fork** (or pull the latest `main`) to switch to these public-domain Wikimedia Commons scans. Thanks to Steve for flagging the licensing mistake — if you are interested in his restoration, please visit his site directly and check his terms of use.
 
 ### Soimoi Tarot Deck
 - **Location**: `tarot/soimoi/`
@@ -81,12 +82,12 @@ TarotCards/
 ├── SOURCES.md
 ├── requirements.txt
 ├── tarot/
-│   ├── rider-waite/      # Rider-Waite-Smith (Steve-P.org, PD)
-│   │   ├── full/         # Full-resolution JPG
-│   │   ├── full-png/     # Lossless PNG originals (same scans)
+│   ├── rider-waite/      # Rider-Waite-Smith (Wikimedia Commons, PD)
+│   │   ├── full/         # 1086×1862 JPG (downscaled from 2100×3600 Commons PNGs)
+│   │   ├── full-png/     # 1086×1862 lossless PNG (same scans)
 │   │   ├── 720px/        # Resized cards (720px wide)
 │   │   ├── gif/          # Generated GIF animations
-│   │   └── metadata.json
+│   │   └── metadata.json # Per-card Commons URLs, licences & 2100×3600 originals
 │   ├── soimoi/           # Soimoi deck by Mike Koz (CC BY 4.0)
 │   │   ├── full/
 │   │   ├── 720px/
@@ -140,7 +141,8 @@ Required packages:
 # List the decks this script knows how to fetch
 python scripts/download_commons_deck.py --list
 
-# Download a full deck (saved to tarot/<deck>/full/)
+# Download a full deck (saved to tarot/<deck>/full/, or full-2100/ for rider-waite)
+python scripts/download_commons_deck.py --deck rider-waite
 python scripts/download_commons_deck.py --deck sola-busca
 python scripts/download_commons_deck.py --deck marseille
 python scripts/download_commons_deck.py --deck etteilla   # also: vieville, visconti-sforza, oswald-wirth, tarot-nouveau
