@@ -48,6 +48,29 @@ Attribution is required. Suggested credit (an About / Credits screen is fine):
 
 > "Soimoi Tarot" by Mike Koz (https://koz.tv/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
+## Divinate Tarot Deck
+
+### Source Information
+- **Author**: Divinate ([divinate.app](https://divinate.app/))
+- **Year**: 2026
+- **Method**: Created with a generative image model; scenes inspired by the 1909 cards drawn by Pamela Colman Smith
+- **Source**: https://divinate.app/free-tarot-card-images/
+- **License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see [tarot/divinate/LICENSE](tarot/divinate/LICENSE)
+
+### Image Details
+- **Cards**: 78 (`00_Fool.png`–`21_World.png`, `{Suit}{01-14}.png`)
+- **Format**: PNG, 600×1040 px, transparent corners
+
+### Copyright Status
+Released under CC BY 4.0 and may be used for any purpose, including commercial
+projects. Copyright protection for AI-generated images differs between
+jurisdictions; to the extent any rights exist, they are licensed under CC BY 4.0.
+
+### Attribution Requirements
+Attribution is required. Suggested credit:
+
+> Card pictures: Divinate (https://divinate.app), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
 ## Sola Busca Tarot Deck
 
 ### Source Information

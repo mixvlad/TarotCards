@@ -4,7 +4,7 @@ A curated collection of tarot card decks with high-quality images and comprehens
 
 ## Overview
 
-This repository contains various tarot card decks: public domain decks and the original Soimoi deck, released under Creative Commons. Each deck is organized in its own directory with proper attribution and source information.
+This repository contains various tarot card decks: public domain decks and the Soimoi and Divinate decks, released under Creative Commons. Each deck is organized in its own directory with proper attribution and source information.
 
 ## Available Decks
 
@@ -23,6 +23,13 @@ This repository contains various tarot card decks: public domain decks and the o
 - **License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free for any use, including commercial, with attribution (see [tarot/soimoi/LICENSE](tarot/soimoi/LICENSE))
 - **Description**: Original 78-card tarot deck
 - **Format**: JPG images in full resolution and 720px
+
+### Divinate Tarot Deck
+- **Location**: `tarot/divinate/`
+- **Author**: Divinate ([divinate.app](https://divinate.app/)), created with a generative image model
+- **License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free for any use, including commercial, with attribution (see [tarot/divinate/LICENSE](tarot/divinate/LICENSE))
+- **Description**: A modern 78-card deck in dark lines with a little colour, with scenes inspired by the 1909 cards
+- **Format**: 78 PNG cards, `600×1040`, transparent corners, RWS-style names
 
 ### Sola Busca Tarot Deck
 - **Location**: `tarot/sola-busca/`
@@ -92,6 +99,9 @@ TarotCards/
 │   │   ├── full/
 │   │   ├── 720px/
 │   │   ├── gif/
+│   │   └── LICENSE
+│   ├── divinate/         # Divinate deck (CC BY 4.0)
+│   │   ├── full/
 │   │   └── LICENSE
 │   ├── sola-busca/       # Sola Busca deck (Wikimedia Commons, PD)
 │   │   ├── full/
@@ -395,15 +405,17 @@ Each part of the repository has its own license:
 | Scripts and documentation | [MIT](LICENSE) |
 | Rider-Waite, Sola Busca, Tarot de Marseille, Grand Etteilla, Viéville, Visconti-Sforza, Oswald Wirth, Tarot Nouveau images | Public Domain |
 | Soimoi deck images (`tarot/soimoi/`) | [CC BY 4.0](tarot/soimoi/LICENSE) |
+| Divinate deck images (`tarot/divinate/`) | [CC BY 4.0](tarot/divinate/LICENSE) |
 
 **This means**:
 - ✅ Public domain decks can be used for any purpose without restrictions
 - ✅ The Soimoi deck can be used for any purpose, including commercial, as long as you credit the author: *"Soimoi Tarot" by Mike Koz (https://koz.tv/), licensed under CC BY 4.0*
+- ✅ The Divinate deck can be used the same way, with this credit: *Card pictures: Divinate (https://divinate.app), CC BY 4.0*
 - ✅ The scripts can be used, modified and redistributed under the MIT license
 
 ## Sources and Attribution
 
-All decks except Soimoi come from public domain sources. The Soimoi deck is an original work by Mike Koz. See [SOURCES.md](SOURCES.md) for detailed attribution information.
+All decks except Soimoi and Divinate come from public domain sources. The Soimoi deck is an original work by Mike Koz, and the Divinate deck is by Divinate (https://divinate.app/). See [SOURCES.md](SOURCES.md) for detailed attribution information.
 
 ## Disclaimer
 
