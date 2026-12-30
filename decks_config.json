@@ -32,6 +32,20 @@
       "source": "Mike Koz (https://koz.tv/)",
       "license": "CC BY 4.0"
     },
+    "divinate": {
+      "name": "Divinate",
+      "description": "Современная колода Divinate по мотивам карт 1909 года",
+      "source_dir": "tarot/divinate",
+      "full_size_dir": "tarot/divinate/full",
+      "resized_dirs": {},
+      "gif_dir": "tarot/divinate/gif",
+      "card_count": 78,
+      "card_format": "png",
+      "naming_pattern": "*",
+      "has_cover": false,
+      "source": "Divinate (https://divinate.app/)",
+      "license": "CC BY 4.0"
+    },
     "sola-busca": {
       "name": "Sola Busca",
       "description": "Старейшая полностью иллюстрированная колода таро (Италия, ок. 1491)",
